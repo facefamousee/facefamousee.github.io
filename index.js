@@ -16,7 +16,7 @@ for (let i = 0; i < b['images'].length; i++)
     {
         a.innerHTML +=  `
                             <div class="div-item">
-                                <img id="div-img" src="assets/image/${b['images'][i]}" alt="Director and @facefamousee.">
+                                <img id="div-img" src="assets/image/${b['images'][i]}" alt="${b['description'][i]}">
                                 <h3>${b['titles'][i]}</h3>
                                 <p>${b['description'][i]}</p>
                             </div>
